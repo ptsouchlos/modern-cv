@@ -1,0 +1,11 @@
+[conf]
+default-lang = "no"
+
+[lang.no]
+resume = "TEST"
+dear = "Hello"
+cover-letter = "Cover Letter"
+attached = "SEE ATTACHED"
+curriculum-vitae = "CV"
+sincerely = "Yours truly"
+letter-position-pretext = "DEMONSTRATION OF"
