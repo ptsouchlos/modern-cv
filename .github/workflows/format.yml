@@ -1,9 +1,14 @@
 name: Format
+
+# Pull requests, not pushes: a merge to main would rerun the checks its PR just passed. The
+# weekly run on main catches what no PR caused (a new toolchain or runner image, a yanked
+# dependency, two PRs that break only together). Run it by hand to check main after a risky merge.
 on:
-  push:
-    branches: [main]
   pull_request:
     branches: [main]
+  schedule:
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
 
 jobs:
   check-format:
