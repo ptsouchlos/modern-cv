@@ -2,7 +2,6 @@
 
 // Uncomment the following line to use a custom language file
 // #let lang = toml("custom_lang.toml")
-#let lang = none
 
 #show: coverletter.with(
   author: (
@@ -36,7 +35,8 @@
   paper-size: "us-gov-legal",
   description: "Cover letter of John",
   keywords: "Software",
-  lang_data: lang,
+  // See above for how to use a custom language file
+  // lang_data: lang,
 )
 
 #hiring-entity-info(
@@ -51,7 +51,8 @@
 #letter-heading(
   job-position: "Software Engineer",
   addressee: "Sir or Madame",
-  lang_data: lang,
+  // See above for how to use a custom language file
+  // lang_data: lang,
 )
 
 = About Me

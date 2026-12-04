@@ -2,7 +2,6 @@
 
 // Uncomment the following line to use a custom language file
 // #let lang = toml("custom_lang.toml")
-#let lang = none
 
 #show: resume.with(
   author: (
@@ -46,7 +45,8 @@
   show-address-icon: true,
   paper-size: "us-letter",
   contact-items-separator: box[#h(2pt)#text("|")#h(2pt)],
-  lang_data: lang,
+  // See above for how to use a custom language file
+  // lang_data: lang,
 )
 
 #include "sections/projects.typ"
