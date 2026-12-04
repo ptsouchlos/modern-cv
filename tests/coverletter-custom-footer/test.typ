@@ -1,4 +1,4 @@
-#import "@local/modern-cv:0.11.0": *
+#import "../../src/lib.typ": *
 
 // Cover letters expose the same custom-footer API as resumes.
 #show: coverletter.with(

@@ -1,4 +1,4 @@
-#import "@local/modern-cv:0.11.0": *
+#import "../../src/lib.typ": *
 
 // Assert on page settings directly: a blank footer must keep its reserved
 // margin, while show-footer: false must suppress any footer and its margin.
