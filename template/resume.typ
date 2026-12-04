@@ -41,7 +41,7 @@
   date: datetime.today().display(),
   language: "en",
   colored-headers: true,
-  show-footer: true,
+  show-footer: false,
   show-address-icon: true,
   paper-size: "us-letter",
   contact-items-separator: box[#h(2pt)#text("|")#h(2pt)],
