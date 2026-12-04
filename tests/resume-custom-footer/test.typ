@@ -1,4 +1,4 @@
-#import "@local/modern-cv:0.11.0": *
+#import "../../src/lib.typ": *
 
 // Custom content replaces the whole footer, with caller-controlled styling,
 // links, and a page counter that must resolve separately on each page.
