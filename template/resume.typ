@@ -1,5 +1,9 @@
 #import "@preview/modern-cv:0.11.0": *
 
+// Uncomment the following line to use a custom language file
+// #let lang = toml("custom_lang.toml")
+#let lang = none
+
 #show: resume.with(
   author: (
     firstname: "John",
@@ -38,10 +42,11 @@
   date: datetime.today().display(),
   language: "en",
   colored-headers: true,
-  show-footer: false,
+  show-footer: true,
   show-address-icon: true,
   paper-size: "us-letter",
   contact-items-separator: box[#h(2pt)#text("|")#h(2pt)],
+  lang_data: lang,
 )
 
 #include "sections/projects.typ"

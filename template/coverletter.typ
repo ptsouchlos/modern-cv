@@ -1,5 +1,9 @@
 #import "@preview/modern-cv:0.11.0": *
 
+// Uncomment the following line to use a custom language file
+// #let lang = toml("custom_lang.toml")
+#let lang = none
+
 #show: coverletter.with(
   author: (
     firstname: "John",
@@ -23,7 +27,7 @@
   font: "Times New Roman",
   // Remove the following line to show the footer
   // Or set the value to `true`
-  show-footer: false,
+  show-footer: true,
   // this defaults to false
   show-address-icon: true,
   // set this to `none` to show the default or remove it completely
@@ -32,6 +36,7 @@
   paper-size: "us-gov-legal",
   description: "Cover letter of John",
   keywords: "Software",
+  lang_data: lang,
 )
 
 #hiring-entity-info(
@@ -43,7 +48,7 @@
   ),
 )
 
-#letter-heading(job-position: "Software Engineer", addressee: "Sir or Madame")
+#letter-heading(job-position: "Software Engineer", addressee: "Sir or Madame", lang_data: lang)
 
 = About Me
 #lorem(80)
