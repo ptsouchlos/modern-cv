@@ -48,7 +48,11 @@
   ),
 )
 
-#letter-heading(job-position: "Software Engineer", addressee: "Sir or Madame", lang_data: lang)
+#letter-heading(
+  job-position: "Software Engineer",
+  addressee: "Sir or Madame",
+  lang_data: lang,
+)
 
 = About Me
 #lorem(80)
