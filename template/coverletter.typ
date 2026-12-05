@@ -1,5 +1,8 @@
 #import "@preview/modern-cv:0.11.0": *
 
+// Uncomment the following line to use a custom language file
+// #let lang = toml("custom_lang.toml")
+
 #show: coverletter.with(
   author: (
     firstname: "John",
@@ -32,6 +35,8 @@
   paper-size: "us-gov-legal",
   description: "Cover letter of John",
   keywords: "Software",
+  // See above for how to use a custom language file
+  // lang_data: lang,
 )
 
 #hiring-entity-info(
@@ -43,7 +48,12 @@
   ),
 )
 
-#letter-heading(job-position: "Software Engineer", addressee: "Sir or Madame")
+#letter-heading(
+  job-position: "Software Engineer",
+  addressee: "Sir or Madame",
+  // See above for how to use a custom language file
+  // lang_data: lang,
+)
 
 = About Me
 #lorem(80)
