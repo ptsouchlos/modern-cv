@@ -33,59 +33,60 @@
 
 = Author fields
 
-Both the `resume` and `coverletter` functions take an `author` table describing the person behind the document. `firstname`, `lastname` and `positions` are required; every other field is optional and only rendered if set. The same field list applies to both functions, and the cover letter additionally supports `credentials` and `signature`.
+Both the `resume` and `coverletter` functions take an `author` dictionary describing the person behind the document. `firstname`, `lastname` and `positions` are required; every other field is optional and only rendered if set. The same field list applies to both functions, and the cover letter additionally supports `credentials` and `signature`.
 
-= Contact fields
+== Contact fields
 
-Contact fields are rendered with a dedicated icon each. The link prefix column shows what is prepended to the field value to form the link; a dash means no link.
+Each contact field is rendered with its own icon, except `custom` entries, where the icon is optional. The link column shows the link built from the field value; a dash means no link.
 
 #table(
+  columns: (auto, auto, 1fr),
   table.header(
     [*Field*],
-    [*Link prefix*],
+    [*Link*],
     [*Displayed text*],
   ),
   [`birth`],
   [—],
   [The value],
   [`phone`],
-  [`tel:`],
+  [`tel:<value>`],
   [The value],
   [`email`],
-  [`mailto:`],
+  [`mailto:<value>`],
   [The value],
   [`github`],
-  [`https://github.com/`],
+  [`https://github.com/<value>`],
   [The value],
   [`gitlab`],
-  [`https://gitlab.com/`],
+  [`https://gitlab.com/<value>`],
   [The value],
   [`bitbucket`],
-  [`https://bitbucket.org/`],
+  [`https://bitbucket.org/<value>`],
   [The value],
   [`codeberg`],
-  [`https://codeberg.org/`],
+  [`https://codeberg.org/<value>`],
   [The value],
   [`linkedin`],
-  [`https://www.linkedin.com/in/`],
+  [`https://www.linkedin.com/in/<value>`],
   [The author's full name],
   [`twitter`],
-  [`https://twitter.com/`],
+  [`https://twitter.com/<value>`],
   [The value, prefixed with an @ sign],
   [`telegram`],
-  [`https://t.me/`],
+  [`https://t.me/<value>`],
   [The value, prefixed with an @ sign],
   [`bluesky`],
-  [`https://bsky.app/profile/`],
+  [`https://bsky.app/profile/<value>`],
   [The value, prefixed with an @ sign],
   [`mastodon`],
-  [`https://mastodon.social/@`],
+  [`https://mastodon.social/@<value>`],
   [The value, prefixed with an @ sign],
   [`scholar`],
-  [`https://scholar.google.com/citations?user=`],
+  [`https://scholar.google.com/citations?user=<value>`],
   [The author's full name],
   [`orcid`],
-  [`https://orcid.org/`],
+  [`https://orcid.org/<value>`],
   [The value],
   [`website`],
   [The value, as-is],
@@ -95,9 +96,10 @@ Contact fields are rendered with a dedicated icon each. The link prefix column s
   [The entry's `text` field],
 )
 
-= Other fields
+== Other fields
 
 #table(
+  columns: (auto, 1fr),
   table.header(
     [*Field*],
     [*Description*],
