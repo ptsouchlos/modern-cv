@@ -7,6 +7,17 @@
   "remoteUser": "contributor",
   "workspaceFolder": "/workspace",
   "workspaceMount": "",
-  "runArgs": ["--volume=${localWorkspaceFolder}:/workspace:z"],
-  "updateRemoteUserUID": true
+  "runArgs": [
+    "--volume=${localWorkspaceFolder}:/workspace:z"
+  ],
+  "updateRemoteUserUID": true,
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "myriad-dreamin.tinymist",
+        "sclu1034.justfile",
+        "yzhang.markdown-all-in-one"
+      ]
+    }
+  }
 }
