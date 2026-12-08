@@ -49,14 +49,32 @@ Each contact field is rendered with its own icon, except `custom` entries, where
   [`gitlab`], [`https://gitlab.com/<value>`], [The value],
   [`bitbucket`], [`https://bitbucket.org/<value>`], [The value],
   [`codeberg`], [`https://codeberg.org/<value>`], [The value],
-  [`linkedin`], [`https://www.linkedin.com/in/<value>`], [The author's full name],
-  [`twitter`], [`https://twitter.com/<value>`], [The value, prefixed with an @ sign],
+  [`linkedin`],
+  [`https://www.linkedin.com/in/<value>`],
+  [The author's full name],
+
+  [`twitter`],
+  [`https://twitter.com/<value>`],
+  [The value, prefixed with an @ sign],
+
   [`telegram`], [`https://t.me/<value>`], [The value, prefixed with an @ sign],
-  [`bluesky`], [`https://bsky.app/profile/<value>`], [The value, prefixed with an @ sign],
-  [`mastodon`], [`https://mastodon.social/@<value>`], [The value, prefixed with an @ sign],
-  [`scholar`], [`https://scholar.google.com/citations?user=<value>`], [The author's full name],
+  [`bluesky`],
+  [`https://bsky.app/profile/<value>`],
+  [The value, prefixed with an @ sign],
+
+  [`mastodon`],
+  [`https://mastodon.social/@<value>`],
+  [The value, prefixed with an @ sign],
+
+  [`scholar`],
+  [`https://scholar.google.com/citations?user=<value>`],
+  [The author's full name],
+
   [`orcid`], [`https://orcid.org/<value>`], [The value],
-  [`website`], [The value, as-is], [The value without a leading `https://` or `http://`],
+  [`website`],
+  [The value, as-is],
+  [The value without a leading `https://` or `http://`],
+
   [`custom`], [The entry's `link` field], [The entry's `text` field],
 )
 
@@ -65,14 +83,21 @@ Each contact field is rendered with its own icon, except `custom` entries, where
 #table(
   columns: (auto, 1fr),
   table.header([*Field*], [*Description*]),
-  [`firstname`], [Required. The author's first name, shown in the header (and in the default cover letter signature).],
-  [`lastname`], [Required. The author's last name, shown in the header (and in the default cover letter signature).],
+  [`firstname`],
+  [Required. The author's first name, shown in the header (and in the default cover letter signature).],
+
+  [`lastname`],
+  [Required. The author's last name, shown in the header (and in the default cover letter signature).],
+
   [`positions`], [Required. An array of job titles, shown under the name.],
   [`address`],
   [Shown in the resume header or the cover letter heading under the positions. Prefixed with a location-crosshairs icon when `show-address-icon` is set.],
 
-  [`credentials`], [Cover letter only. A string, appended to the name in the default signature.],
-  [`signature`], [Cover letter only. Content shown above the name in the default signature (e.g., a signature image).],
+  [`credentials`],
+  [Cover letter only. A string, appended to the name in the default signature.],
+
+  [`signature`],
+  [Cover letter only. Content shown above the name in the default signature (e.g., a signature image).],
 )
 
 `mastodon` always links to `mastodon.social`. For an account on another server, use a `custom` entry instead.
