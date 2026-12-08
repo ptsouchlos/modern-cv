@@ -31,6 +31,97 @@
   omit-private-definitions: true,
 )
 
+= Author fields
+
+Both the `resume` and `coverletter` functions take an `author` table describing the person behind the document. `firstname`, `lastname` and `positions` are required; every other field is optional and only rendered if set. The same field list applies to both functions, and the cover letter additionally supports `credentials` and `signature`.
+
+= Contact fields
+
+Contact fields are rendered with a dedicated icon each. The link prefix column shows what is prepended to the field value to form the link; a dash means no link.
+
+#table(
+  table.header(
+    [*Field*],
+    [*Link prefix*],
+    [*Displayed text*],
+  ),
+  [`birth`],
+  [—],
+  [The value],
+  [`phone`],
+  [`tel:`],
+  [The value],
+  [`email`],
+  [`mailto:`],
+  [The value],
+  [`github`],
+  [`https://github.com/`],
+  [The value],
+  [`gitlab`],
+  [`https://gitlab.com/`],
+  [The value],
+  [`bitbucket`],
+  [`https://bitbucket.org/`],
+  [The value],
+  [`codeberg`],
+  [`https://codeberg.org/`],
+  [The value],
+  [`linkedin`],
+  [`https://www.linkedin.com/in/`],
+  [The author's full name],
+  [`twitter`],
+  [`https://twitter.com/`],
+  [The value, prefixed with an @ sign],
+  [`telegram`],
+  [`https://t.me/`],
+  [The value, prefixed with an @ sign],
+  [`bluesky`],
+  [`https://bsky.app/profile/`],
+  [The value, prefixed with an @ sign],
+  [`mastodon`],
+  [`https://mastodon.social/@`],
+  [The value, prefixed with an @ sign],
+  [`scholar`],
+  [`https://scholar.google.com/citations?user=`],
+  [The author's full name],
+  [`orcid`],
+  [`https://orcid.org/`],
+  [The value],
+  [`website`],
+  [The value, as-is],
+  [The value without a leading `https://` or `http://`],
+  [`custom`],
+  [The entry's `link` field],
+  [The entry's `text` field],
+)
+
+= Other fields
+
+#table(
+  table.header(
+    [*Field*],
+    [*Description*],
+  ),
+  [`firstname`],
+  [Required. The author's first name, shown in the header (and in the default cover letter signature).],
+  [`lastname`],
+  [Required. The author's last name, shown in the header (and in the default cover letter signature).],
+  [`positions`],
+  [Required. An array of job titles, shown under the name.],
+  [`address`],
+  [Shown in the resume header or the cover letter heading under the positions. Prefixed with a location-crosshairs icon when `show-address-icon` is set.],
+  [`credentials`],
+  [Cover letter only. A string or array of strings, appended to the name in the default signature.],
+  [`signature`],
+  [Cover letter only. Content shown above the name in the default signature (e.g., a signature image).],
+)
+
+The `custom` field is an array of dictionaries, each with the following fields:
+
+- `text` (string, required): The displayed text.
+- `icon` (string, optional): Any Font Awesome icon name, e.g. `youtube` or `forgejo`. Use it for platforms without a dedicated field, such as a self-hosted Forgejo instance or a YouTube channel.
+- `link` (string, optional): The link target. Omit it to show the item without a link.
+
 #pagebreak()
 
 #tidy.show-module(helper-docs)

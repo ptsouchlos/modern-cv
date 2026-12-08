@@ -64,7 +64,27 @@
 ///
 /// The original template: https://github.com/posquit0/Awesome-CV
 ///
-/// - author (dictionary): Structure that takes in all the author's information
+/// - author (dictionary): Structure that takes in all the author's information. `firstname`, `lastname` and `positions` are required; all other fields are optional and only rendered if set. See the Author fields section of the manual for link prefixes and display details. Available fields:
+///   - `firstname` (string, required): The author's first name, shown in the header.
+///   - `lastname` (string, required): The author's last name, shown in the header.
+///   - `positions` (array of strings, required): The author's positions, shown under the name.
+///   - `address` (string): Shown in the header under the positions. Prefixed with a location-crosshairs icon when `show-address-icon` is set.
+///   - `birth` (string): The author's date of birth, shown with a cake icon.
+///   - `phone` (string): Linked as `tel:` + value.
+///   - `email` (string): Linked as `mailto:` + value.
+///   - `github` (string): Linked as `https://github.com/` + value.
+///   - `gitlab` (string): Linked as `https://gitlab.com/` + value.
+///   - `bitbucket` (string): Linked as `https://bitbucket.org/` + value.
+///   - `codeberg` (string): Linked as `https://codeberg.org/` + value.
+///   - `linkedin` (string): Linked as `https://www.linkedin.com/in/` + value. The author's full name is shown instead of the value.
+///   - `twitter` (string): Linked as `https://twitter.com/` + value. The value is shown with a leading `@`.
+///   - `telegram` (string): Linked as `https://t.me/` + value. The value is shown with a leading `@`.
+///   - `bluesky` (string): Linked as `https://bsky.app/profile/` + value. The value is shown with a leading `@`.
+///   - `mastodon` (string): Linked as `https://mastodon.social/@` + value. The value is shown with a leading `@`.
+///   - `scholar` (string): Linked as `https://scholar.google.com/citations?user=` + value. The author's full name is shown instead of the value.
+///   - `orcid` (string): Linked as `https://orcid.org/` + value.
+///   - `website` (string): Used as-is as the link. The displayed text has a leading `https://` or `http://` removed.
+///   - `custom` (array of dictionaries): Additional contact entries. Each entry requires `text` (string) and optionally takes `icon` (string, any Font Awesome icon name) and `link` (string).
 /// - profile-picture (image): The profile picture of the author. This will be cropped to a circle and should be square in nature.
 /// - profile-picture-diameter (length): The diameter of the profile picture.
 /// - contact-items-separator (content): Separator to use between the "contact" items in the header of the resume. This includes items like your email, website, Github account, phone number and so on. The default is blank spacing.
