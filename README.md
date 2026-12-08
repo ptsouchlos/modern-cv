@@ -112,28 +112,28 @@ Documentation for this template is published with each commit. See the attached 
 
 The `author` option of both `resume` and `coverletter` accepts the following fields. `firstname`, `lastname` and `positions` are required; the rest are optional and only rendered if set.
 
-| Field | Link | Displayed text |
-| --- | --- | --- |
-| `firstname` | — | Required. The author's first name, shown in the header (and in the default cover letter signature) |
-| `lastname` | — | Required. The author's last name, shown in the header (and in the default cover letter signature) |
-| `positions` | — | Required. An array of job titles, shown under the name |
-| `address` | — | Shown in the resume header or the cover letter heading, under the positions; prefixed with an icon when `show-address-icon` is set |
-| `birth` | — | The value |
-| `phone` | `tel:<value>` | The value |
-| `email` | `mailto:<value>` | The value |
-| `github` | `https://github.com/<value>` | The value |
-| `gitlab` | `https://gitlab.com/<value>` | The value |
-| `bitbucket` | `https://bitbucket.org/<value>` | The value |
-| `codeberg` | `https://codeberg.org/<value>` | The value |
-| `linkedin` | `https://www.linkedin.com/in/<value>` | The author's full name |
-| `twitter` | `https://twitter.com/<value>` | The value with a leading `@` |
-| `telegram` | `https://t.me/<value>` | The value with a leading `@` |
-| `bluesky` | `https://bsky.app/profile/<value>` | The value with a leading `@` |
-| `mastodon` | `https://mastodon.social/@<value>` | The value with a leading `@` |
-| `scholar` | `https://scholar.google.com/citations?user=<value>` | The author's full name |
-| `orcid` | `https://orcid.org/<value>` | The value |
-| `website` | The value, as-is | The value without a leading `https://` or `http://` |
-| `custom` | Each entry's `link` field | Each entry's `text` field |
+| Field       | Link                                                | Displayed text                                                                                                                     |
+| ----------- | --------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `firstname` | —                                                   | Required. The author's first name, shown in the header (and in the default cover letter signature)                                 |
+| `lastname`  | —                                                   | Required. The author's last name, shown in the header (and in the default cover letter signature)                                  |
+| `positions` | —                                                   | Required. An array of job titles, shown under the name                                                                             |
+| `address`   | —                                                   | Shown in the resume header or the cover letter heading, under the positions; prefixed with an icon when `show-address-icon` is set |
+| `birth`     | —                                                   | The value                                                                                                                          |
+| `phone`     | `tel:<value>`                                       | The value                                                                                                                          |
+| `email`     | `mailto:<value>`                                    | The value                                                                                                                          |
+| `github`    | `https://github.com/<value>`                        | The value                                                                                                                          |
+| `gitlab`    | `https://gitlab.com/<value>`                        | The value                                                                                                                          |
+| `bitbucket` | `https://bitbucket.org/<value>`                     | The value                                                                                                                          |
+| `codeberg`  | `https://codeberg.org/<value>`                      | The value                                                                                                                          |
+| `linkedin`  | `https://www.linkedin.com/in/<value>`               | The author's full name                                                                                                             |
+| `twitter`   | `https://twitter.com/<value>`                       | The value with a leading `@`                                                                                                       |
+| `telegram`  | `https://t.me/<value>`                              | The value with a leading `@`                                                                                                       |
+| `bluesky`   | `https://bsky.app/profile/<value>`                  | The value with a leading `@`                                                                                                       |
+| `mastodon`  | `https://mastodon.social/@<value>`                  | The value with a leading `@`                                                                                                       |
+| `scholar`   | `https://scholar.google.com/citations?user=<value>` | The author's full name                                                                                                             |
+| `orcid`     | `https://orcid.org/<value>`                         | The value                                                                                                                          |
+| `website`   | The value, as-is                                    | The value without a leading `https://` or `http://`                                                                                |
+| `custom`    | Each entry's `link` field                           | Each entry's `text` field                                                                                                          |
 
 The cover letter additionally supports `credentials` (a string or array of strings, appended to the name in the default signature) and `signature` (content shown above the name in the default signature, e.g. a signature image).
 
