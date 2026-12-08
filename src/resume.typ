@@ -89,17 +89,17 @@
 /// - profile-picture-diameter (length): The diameter of the profile picture.
 /// - contact-items-separator (content): Separator to use between the "contact" items in the header of the resume. This includes items like your email, website, Github account, phone number and so on. The default is blank spacing.
 /// - contact-items-inset (dictionary): Gap between contact item icon and contact item text.
-/// - date (datetime | string): The date the resume was created. Defaults to today, formatted per `language`. Pass a `str` to bypass locale formatting entirely.
+/// - date (datetime, string): The date the resume was created. Defaults to today, formatted per `language`. Pass a `str` to bypass locale formatting entirely.
 /// - accent-color (color): The accent color of the resume
 /// - colored-headers (boolean): Whether the headers should be colored or not
 /// - show-footer (boolean): Whether to show the footer or not. When false, custom footer content is also hidden and no extra bottom margin is added.
-/// - footer (content | none): Custom footer content. Omit this option or pass `none` to use the default date, author, document type, and page number. Pass `[]` for an empty footer while retaining the footer margin. Custom content controls its own formatting.
+/// - footer (content, none): Custom footer content. Omit this option or pass `none` to use the default date, author, document type, and page number. Pass `[]` for an empty footer while retaining the footer margin. Custom content controls its own formatting.
 /// - language (string): The language of the resume, defaults to "en". See lang.toml for available languages
 /// - margins (dictionary): The margin values for the resume. Note: when show-footer is true, 10mm is added to the bottom margin to accommodate the footer.
 /// - use-smallcaps (boolean): Whether to use small caps formatting throughout the template
 /// - show-address-icon (boolean): Whether to show the address icon
-/// - description (str | none): The PDF description
-/// - keywords (array | str): The PDF keywords
+/// - description (str, none): The PDF description
+/// - keywords (array, str): The PDF keywords
 /// - body (content): The body of the resume
 /// -> none
 #let resume(

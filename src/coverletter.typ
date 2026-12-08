@@ -106,20 +106,20 @@
 /// - signature-alignment (alignment): Alignment of the signature.
 /// - credentials-separator (str): Separator between the name and the credentials in the default signature.
 /// - par-spacing (length): Spacing between paragraphs of the letter content.
-/// - date (datetime | string): The date the cover letter was created. Defaults to today, formatted per `language`. Pass a `str` to bypass locale formatting entirely.
+/// - date (datetime, string): The date the cover letter was created. Defaults to today, formatted per `language`. Pass a `str` to bypass locale formatting entirely.
 /// - accent-color (color): The accent color of the cover letter
 /// - language (string): The language of the cover letter, defaults to "en". See lang.toml for available languages
 /// - margins (dictionary): The margin values for the cover letter. Note: when show-footer is true, 10mm is added to the bottom margin to accommodate the footer.
 /// - font (array): The font families of the cover letter
 /// - header-font (array): The font families of the cover letter header
 /// - show-footer (boolean): Whether to show the footer or not. When false, custom footer content is also hidden and no extra bottom margin is added.
-/// - footer (content | none): Custom footer content. Omit this option or pass `none` to use the default date, author, document type, and page number. Pass `[]` for an empty footer while retaining the footer margin. Custom content controls its own formatting.
+/// - footer (content, none): Custom footer content. Omit this option or pass `none` to use the default date, author, document type, and page number. Pass `[]` for an empty footer while retaining the footer margin. Custom content controls its own formatting.
 /// - signature (content): The signature of the cover letter. You can set this to `none` to show the default signature or remove it completely.
 /// - closing (content): The closing of the cover letter. This defaults to "Attached Curriculum Vitae". You can set this to `none` to show the default closing or remove it completely.
 /// - use-smallcaps (boolean): Whether to use small caps formatting throughout the template
 /// - show-address-icon (boolean): Whether to show the address icon
-/// - description (str | none): The PDF description
-/// - keywords (array | str): The PDF keywords
+/// - description (str, none): The PDF description
+/// - keywords (array, str): The PDF keywords
 /// - body (content): The body of the cover letter
 #let coverletter(
   author: (:),
@@ -328,7 +328,7 @@
 
 /// Cover letter heading that takes in the information for the hiring company and formats it properly.
 /// - entity-info (content): The information of the hiring entity including the company name, the target (who's attention to), street address, and city
-/// - date (datetime | string): The date the letter was written. Defaults to today, formatted per `language`. Pass a `str` to bypass locale formatting entirely.
+/// - date (datetime, string): The date the letter was written. Defaults to today, formatted per `language`. Pass a `str` to bypass locale formatting entirely.
 /// - language (string): The language used to format `date`, defaults to "en". This is independent from `coverletter`'s `language` argument since `hiring-entity-info` is called separately — pass the same value you gave `coverletter.with(language: ...)`.
 #let hiring-entity-info(
   entity-info: (:),
