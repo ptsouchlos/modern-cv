@@ -135,7 +135,9 @@ The `author` option of both `resume` and `coverletter` accepts the following fie
 | `website`   | The value, as-is                                    | The value without a leading `https://` or `http://`                                                                                |
 | `custom`    | Each entry's `link` field                           | Each entry's `text` field                                                                                                          |
 
-The cover letter additionally supports `credentials` (a string or array of strings, appended to the name in the default signature) and `signature` (content shown above the name in the default signature, e.g. a signature image).
+The cover letter additionally supports `credentials` (a string, appended to the name in the default signature) and `signature` (content shown above the name in the default signature, e.g. a signature image).
+
+`mastodon` always links to `mastodon.social`. For an account on another server, use a `custom` entry instead.
 
 `custom` is an array of dictionaries, each with a required `text` field and optional `icon` (any Font Awesome icon name) and `link` fields. Use it for platforms without a dedicated field, such as a self-hosted Forgejo instance or a YouTube channel.
 

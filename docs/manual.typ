@@ -71,9 +71,11 @@ Each contact field is rendered with its own icon, except `custom` entries, where
   [`address`],
   [Shown in the resume header or the cover letter heading under the positions. Prefixed with a location-crosshairs icon when `show-address-icon` is set.],
 
-  [`credentials`], [Cover letter only. A string or array of strings, appended to the name in the default signature.],
+  [`credentials`], [Cover letter only. A string, appended to the name in the default signature.],
   [`signature`], [Cover letter only. Content shown above the name in the default signature (e.g., a signature image).],
 )
+
+`mastodon` always links to `mastodon.social`. For an account on another server, use a `custom` entry instead.
 
 The `custom` field is an array of dictionaries, each with the following fields:
 

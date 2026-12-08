@@ -80,7 +80,7 @@
 ///   - `twitter` (string): Linked as `https://twitter.com/` + value. The value is shown with a leading `@`.
 ///   - `telegram` (string): Linked as `https://t.me/` + value. The value is shown with a leading `@`.
 ///   - `bluesky` (string): Linked as `https://bsky.app/profile/` + value. The value is shown with a leading `@`.
-///   - `mastodon` (string): Linked as `https://mastodon.social/@` + value. The value is shown with a leading `@`.
+///   - `mastodon` (string): Linked as `https://mastodon.social/@` + value. The value is shown with a leading `@`. For an account on another server, use a `custom` entry instead.
 ///   - `scholar` (string): Linked as `https://scholar.google.com/citations?user=` + value. The author's full name is shown instead of the value.
 ///   - `orcid` (string): Linked as `https://orcid.org/` + value.
 ///   - `website` (string): Used as-is as the link. The displayed text has a leading `https://` or `http://` removed.
