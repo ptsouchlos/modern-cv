@@ -125,7 +125,7 @@
   author: (:),
   profile-picture: image,
   contact-items-separator: box(width: 6pt, align(center, sym.bar.v)),
-  contact-items-inset: (:),
+  contact-items-inset: (left: 4pt),
   heading-padding: (above: 2em, below: 1em),
   signature-padding: (top: 1em),
   signature-alignment: left,
@@ -288,7 +288,10 @@
   let contacts = {
     set text(size: 8pt, weight: "light", style: "normal")
 
-    let items = helpers.format-contact-items(author)
+    let items = helpers.format-contact-items(
+      author,
+      item-inset: contact-items-inset,
+    )
     align(right, items.join(contact-items-separator))
   }
 
