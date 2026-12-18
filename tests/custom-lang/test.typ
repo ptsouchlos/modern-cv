@@ -19,7 +19,7 @@
   profile-picture: none,
   language: "no",
   show-footer: true,
-  lang_data: lang,
+  lang-data: lang,
 )
 
 = First page
@@ -32,7 +32,7 @@ The custom footer appears on each page.
   profile-picture: none,
   language: "no",
   show-footer: true,
-  lang_data: lang,
+  lang-data: lang,
 )
 
 #hiring-entity-info(
@@ -48,7 +48,7 @@ The custom footer appears on each page.
   job-position: "Software Engineer",
   addressee: "Sir or Madame",
   // See above for how to use a custom language file
-  lang_data: lang,
+  lang-data: lang,
 )
 
 = Header
