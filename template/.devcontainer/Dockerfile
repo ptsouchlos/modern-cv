@@ -1,4 +1,4 @@
-FROM ghcr.io/typst/typst:0.14.2
+FROM ghcr.io/typst/typst:0.15.1
 
 RUN apk add git wget unzip fontconfig
 

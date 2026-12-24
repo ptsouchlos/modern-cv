@@ -1,6 +1,7 @@
 .github
 .fork
 .devcontainer
+.ignore
 mise.toml
 scripts
 template/*.pdf
