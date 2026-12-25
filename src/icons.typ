@@ -3,6 +3,7 @@
 
 #let linkedin = box(fa-icon("linkedin", fill: colors.darknight))
 #let telegram = box(fa-icon("telegram", fill: colors.darknight))
+#let signal = box(fa-icon("signal-messenger", fill: colors.darknight))
 #let github = box(fa-icon("github", fill: colors.darknight))
 #let gitlab = box(fa-icon("gitlab", fill: colors.darknight))
 #let forgejo = box(fa-icon("forgejo", fill: colors.darknight))

@@ -200,6 +200,24 @@
       ),
     )
   }
+  if "signal" in author {
+    // A Signal username can't be turned into a link, so the clickable link is
+    // the optional share link generated in the Signal app.
+    let signal = if type(author.signal) == dictionary {
+      author.signal
+    } else {
+      (username: author.signal)
+    }
+    items.push(
+      contact-entry(
+        (
+          text: signal.username,
+          icon: icons.signal,
+          link: signal.at("link", default: none),
+        ),
+      ),
+    )
+  }
   if "bluesky" in author {
     items.push(
       contact-entry(

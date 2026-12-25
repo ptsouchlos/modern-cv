@@ -12,6 +12,12 @@
     bitbucket: "DeveloperPaul123",
     twitter: "typstapp",
     telegram: "durov",
+    // `signal` also accepts a plain username string; see the
+    // `contact-signal-username` test.
+    signal: (
+      username: "john.42",
+      link: "https://signal.me/#eu/example",
+    ),
     bluesky: "ptsou.bsky.social",
     mastodon: "devpaul",
     codeberg: "ptsou",
