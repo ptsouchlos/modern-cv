@@ -58,6 +58,10 @@ Each contact field is rendered with its own icon, except `custom` entries, where
   [The value, prefixed with an @ sign],
 
   [`telegram`], [`https://t.me/<value>`], [The value, prefixed with an @ sign],
+  [`signal`],
+  [The `link` field, if set],
+  [The `username` field, or the value if it is a plain string],
+
   [`bluesky`],
   [`https://bsky.app/profile/<value>`],
   [The value, prefixed with an @ sign],
@@ -101,6 +105,8 @@ Each contact field is rendered with its own icon, except `custom` entries, where
 )
 
 `mastodon` always links to `mastodon.social`. For an account on another server, use a `custom` entry instead.
+
+`signal` takes either a username string, shown without a link, or a dictionary with a `username` and an optional `link` field. A Signal username can't be turned into a link, so to make the entry clickable, set `link` to the username link you can copy in the Signal app: `signal: (username: "you.42", link: "https://signal.me/#eu/…")`.
 
 The `custom` field is an array of dictionaries, each with the following fields:
 
